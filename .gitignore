@@ -1,0 +1,5 @@
+game/.godot/
+dist/win/
+tools/__pycache__/
+tools/erosion.so
+tools/_tmp/

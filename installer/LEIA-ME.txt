@@ -1,0 +1,32 @@
+ÁGUIA - simulador de águia-careca
+=================================
+
+CONTROLES
+  Mouse ............... olhar e guiar o voo (a águia vai para onde você mira)
+  Espaço ou W ......... bater asas / decolar
+  Shift ............... fechar as asas e mergulhar (no chão: correr)
+  A / D ............... curvar        S ... frear
+  Botão esquerdo ...... garras (segure para agarrar)
+  Botão direito ....... visão de águia (roda do mouse = zoom)
+  E ................... pousar no alvo marcado / alimentar os filhotes
+  F ................... comer (segure, pousada)      G ... soltar a presa
+  Q ................... grito real (segure: grito longo)
+  R ................... parafuso
+  C ................... 1ª / 3ª pessoa
+  Alt ................. olhar em volta sem mudar o rumo
+  Tab ................. diário de descobertas
+  1 a 4 ............... melhorar habilidade ao subir de nível
+  F11 ................. tela cheia     Esc ... pausar
+  Também funciona com controle de Xbox/PlayStation.
+
+SE O JOGO FICAR LENTO
+  Configurações > Qualidade gráfica > Média ou Baixa.
+
+SE O JOGO NÃO ABRIR
+  Use o atalho "Águia (modo de compatibilidade)" no menu Iniciar.
+  Atualizar o driver da placa de vídeo também costuma resolver.
+
+SEU PROGRESSO fica em %APPDATA%\Aguia
+
+Feito com Godot Engine (godotengine.org, licença MIT).
+Fontes Alegreya e Alegreya Sans, de Juan Pablo del Peral / Huerta Tipográfica (licença OFL).
